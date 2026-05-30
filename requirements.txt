@@ -1,0 +1,3 @@
+# Classification runs on a local llama model via Ollama.
+ollama>=0.3
+python-dotenv>=1.0

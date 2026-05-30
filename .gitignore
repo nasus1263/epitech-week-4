@@ -1,0 +1,44 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# 배포/빌드
+build/
+dist/
+*.egg-info/
+.eggs/
+.installed.cfg
+*.egg
+
+# 가상환경
+.venv/
+venv/
+env/
+ENV/
+
+# 테스트/커버리지
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.mypy_cache/
+.ruff_cache/
+
+# ---- 에디터/OS ----
+.vscode/
+.idea/
+*.swp
+.DS_Store
+Thumbs.db
+
+# ---- 비밀값/환경 변수 ----
+.env
+.env.*
+!.env.example
+
+# ---- 런타임 생성 데이터 ----
+# dummy_data.py 시드로부터 실행 시 자동 재생성되므로 추적하지 않음
+email_system/data/
